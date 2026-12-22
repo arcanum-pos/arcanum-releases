@@ -253,7 +253,10 @@ export function pruneIndex(index, keep) {
   return { index: { ...index, releases: releases.slice(0, keep) }, removed: releases.slice(keep).map((r) => r.version) };
 }
 
-export function addToIndex(index, manifest, prerelease) {
+// urgent: a security fix - installations update at the next quiet night
+// instead of waiting the usual days after released_at (arcanum-installer,
+// automatic updates). Only written when set.
+export function addToIndex(index, manifest, prerelease, urgent = false) {
   const releases = (index?.releases || []).filter((r) => r.version !== manifest.version);
   releases.unshift({
     version: manifest.version,
@@ -263,6 +266,7 @@ export function addToIndex(index, manifest, prerelease) {
     format_version: manifest.format_version,
     manifest_url: `${REPO_URL}/releases/download/v${manifest.version}/manifest.json`,
     notes_url: `${REPO_URL}/releases/tag/v${manifest.version}`,
+    ...(urgent ? { urgent: true } : {}),
   });
   releases.sort((a, b) => (a.released_at < b.released_at ? 1 : -1));
   return { format: 'arcanum-releases-index', latest: releases.find((r) => !r.prerelease)?.version ?? null, releases };

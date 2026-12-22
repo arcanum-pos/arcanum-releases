@@ -167,6 +167,16 @@ test('addToIndex keeps newest first, replaces a re-added version, and tracks lat
   assert.equal(index.releases.length, 3);
 });
 
+test('addToIndex marks an urgent release, and only then', async () => {
+  const { addToIndex } = await import('../scripts/lib.mjs');
+  const m = (version, day) => ({ version, format_version: 1, released_at: `2026-12-${day}T00:00:00.000Z` });
+  let index = addToIndex(null, m('0.1.97', '22'), true);
+  assert.equal('urgent' in index.releases[0], false);
+  index = addToIndex(index, m('0.1.98', '23'), true, true);
+  assert.equal(index.releases[0].urgent, true);
+  assert.equal('urgent' in index.releases[1], false);
+});
+
 test('renderNotes: the hand-written notes above the source commits, or just the commits', () => {
   const components = { 'arcanum-backend': { source: 'https://github.com/arcanum-pos/arcanum-backend/tree/abc1234def', commit: 'abc1234def' } };
   const plain = renderNotes('0.1.9', components)

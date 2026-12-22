@@ -3,7 +3,7 @@
 // instead of the GitHub API, which is limited to 60 requests/hour per IP —
 // and Workers share outgoing IPs.
 //
-//   node scripts/update-index.mjs --version 0.1.1 --prerelease true --manifest dist/manifest.json
+//   node scripts/update-index.mjs --version 0.1.1 --prerelease true [--urgent true] --manifest dist/manifest.json
 //
 // Development builds (the Development build workflow) go to their own list,
 // releases-dev.json — an installer only reads it on the development channel,
@@ -17,7 +17,7 @@ const args = Object.fromEntries(process.argv.slice(2).reduce((acc, a, i, all) =>
 const file = args.index || 'releases.json';
 const index = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
 const manifest = JSON.parse(readFileSync(args.manifest || 'dist/manifest.json', 'utf8'));
-let updated = addToIndex(index, manifest, args.prerelease === 'true');
+let updated = addToIndex(index, manifest, args.prerelease === 'true', args.urgent === 'true');
 if (args.keep) {
   const pruned = pruneIndex(updated, Number(args.keep));
   updated = pruned.index;

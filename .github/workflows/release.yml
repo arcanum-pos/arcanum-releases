@@ -19,6 +19,10 @@ on:
         description: 'Mark as pre-release (not "latest")'
         type: boolean
         default: true
+      urgent:
+        description: 'Security fix: installations update at the next quiet night, without the usual wait'
+        type: boolean
+        default: false
 
 # Read-only by default; each job asks for what it needs (OpenSSF Scorecard:
 # token permissions).
@@ -135,7 +139,7 @@ jobs:
         run: |
           npm ci
           gh release download "v${{ inputs.version }}" --pattern manifest.json --dir dist
-          node scripts/update-index.mjs --version "${{ inputs.version }}" --prerelease "${{ inputs.prerelease }}" --manifest dist/manifest.json
+          node scripts/update-index.mjs --version "${{ inputs.version }}" --prerelease "${{ inputs.prerelease }}" --urgent "${{ inputs.urgent }}" --manifest dist/manifest.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add releases.json
