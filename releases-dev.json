@@ -3,6 +3,15 @@
   "latest": null,
   "releases": [
     {
+      "version": "0.1.98-dev.1",
+      "tag": "v0.1.98-dev.1",
+      "prerelease": true,
+      "released_at": "2026-12-22T12:32:15.875Z",
+      "format_version": 1,
+      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.98-dev.1/manifest.json",
+      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.98-dev.1"
+    },
+    {
       "version": "0.1.96-dev.8",
       "tag": "v0.1.96-dev.8",
       "prerelease": true,
@@ -172,23 +181,14 @@
       "format_version": 1,
       "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.91-dev.1/manifest.json",
       "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.91-dev.1"
-    },
-    {
-      "version": "0.1.90-dev.1",
-      "tag": "v0.1.90-dev.1",
-      "prerelease": true,
-      "released_at": "2026-10-30T16:26:12.628Z",
-      "format_version": 1,
-      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.90-dev.1/manifest.json",
-      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.90-dev.1"
     }
   ],
   "built_from": {
-    "arcanum-mailer": "31d92bf147e6fe606290447596bae158d4aa5e1f",
-    "arcanum-devicehub": "c81eca4a9ecb3c1906dff05c3af93e702850e90c",
-    "arcanum-frontends": "0f4d7370e4ce31b020d76f4234e90b68328fa8ce",
-    "arcanum-backend": "da3729dd850e3ef3dd2740444357d0d7e5b0be3e",
-    "arcanum-bff": "ebfc51f4e8e5184159c586a9782e9b05cb5fabe7",
-    "arcanum-installer": "505199d124ace8df4e3faa1eb29f54790b6cecc0"
+    "arcanum-mailer": "142c43c1616372a309d596101d2eea97f3350b8f",
+    "arcanum-devicehub": "ba439de7c1978662bbaa64c55955dec4c3d63c67",
+    "arcanum-frontends": "2108d54a84a1c101472d7dd81ccf173f3751c3fa",
+    "arcanum-backend": "391fd1c8e347cd21b17ad5d4ca22fd928e42486c",
+    "arcanum-bff": "d01aab20273d4567c112ed1eb5b55cf4a1b40279",
+    "arcanum-installer": "16268cf662b5339098cb2bc28c32dcafbd4d3c80"
   }
 }
