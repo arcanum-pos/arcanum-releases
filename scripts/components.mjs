@@ -54,6 +54,8 @@ export const COMPONENTS = [
       INTERNAL_API_KEY: { kind: 'secret', source: 'shared', key: 'INTERNAL_API_KEY' },
       BFF_INTERNAL_KEY: { kind: 'secret', source: 'shared', key: 'BFF_INTERNAL_KEY' },
       MAILER_INTERNAL_KEY: { kind: 'secret', source: 'shared', key: 'MAILER_INTERNAL_KEY' },
+      // Set by the installer (same value as the bff's): its quiet check, GET /internal/activity, before an automatic update.
+      INSTALLER_INTERNAL_KEY: { kind: 'secret', source: 'optional', note: 'installer quiet check (/internal/activity)' },
       // The issuer (invites, demo orgs — MAIL.md decision 6); the bff signs
       // people in. The client id and secret only tell a provider with
       // restricted clients (arcanum-auth) who may sign in: whoever is invited
