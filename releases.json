@@ -3,6 +3,16 @@
   "latest": null,
   "releases": [
     {
+      "version": "0.1.100",
+      "tag": "v0.1.100",
+      "prerelease": true,
+      "released_at": "2026-12-25T12:23:20.833Z",
+      "format_version": 1,
+      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.100/manifest.json",
+      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.100",
+      "urgent": true
+    },
+    {
       "version": "0.1.99",
       "tag": "v0.1.99",
       "prerelease": true,
