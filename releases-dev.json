@@ -3,6 +3,15 @@
   "latest": null,
   "releases": [
     {
+      "version": "0.1.101-dev.1",
+      "tag": "v0.1.101-dev.1",
+      "prerelease": true,
+      "released_at": "2026-12-25T14:41:37.576Z",
+      "format_version": 1,
+      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.101-dev.1/manifest.json",
+      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.101-dev.1"
+    },
+    {
       "version": "0.1.100-dev.1",
       "tag": "v0.1.100-dev.1",
       "prerelease": true,
@@ -172,23 +181,14 @@
       "format_version": 1,
       "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.91-dev.3/manifest.json",
       "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.91-dev.3"
-    },
-    {
-      "version": "0.1.91-dev.2",
-      "tag": "v0.1.91-dev.2",
-      "prerelease": true,
-      "released_at": "2026-11-02T08:43:55.345Z",
-      "format_version": 1,
-      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.91-dev.2/manifest.json",
-      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.91-dev.2"
     }
   ],
   "built_from": {
-    "arcanum-mailer": "142c43c1616372a309d596101d2eea97f3350b8f",
-    "arcanum-devicehub": "ba439de7c1978662bbaa64c55955dec4c3d63c67",
-    "arcanum-frontends": "2108d54a84a1c101472d7dd81ccf173f3751c3fa",
-    "arcanum-backend": "391fd1c8e347cd21b17ad5d4ca22fd928e42486c",
-    "arcanum-bff": "d01aab20273d4567c112ed1eb5b55cf4a1b40279",
-    "arcanum-installer": "5a0e1954a4dadee72fb83b5d1a7462ca8798b316"
+    "arcanum-mailer": "3c3798ff202e1e43ff840691b106c787dd077aed",
+    "arcanum-devicehub": "38899efd992763d8626e54f206fd9316d7df3f44",
+    "arcanum-frontends": "90a89f09126bdd4d0c33b87812447b77bd83febc",
+    "arcanum-backend": "bdac3b8cefb3e3e88db258a83741cf3489c9565c",
+    "arcanum-bff": "9d1a5b7dc87d4f926dfead0be7d45182f488f08d",
+    "arcanum-installer": "88144aa10205dcc8ecb6b5b374d23b3509b96c28"
   }
 }
