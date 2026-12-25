@@ -1,7 +1,7 @@
 # The installer's image. Its tag starts as the chart's appVersion; the
 # installer updates itself afterwards (and owns the image from then on).
 image:
-  repository: ghcr.io/arcanum-pos/tresjr-installer
+  repository: ghcr.io/arcanum-pos/arcanum-installer
   tag: ""
   pullPolicy: IfNotPresent
 

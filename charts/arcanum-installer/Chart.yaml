@@ -1,6 +1,6 @@
 apiVersion: v2
-name: tresjr-installer
-description: Installs the tresjr installer in your cluster — it installs and updates the rest itself (SELF_HOSTING.md).
+name: arcanum-installer
+description: Installs the arcanum installer in your cluster — it installs and updates the rest itself (SELF_HOSTING.md).
 type: application
 # The chart's own version, and the installer release it starts with. After
 # installing, updates go through the installer (one click); helm upgrade

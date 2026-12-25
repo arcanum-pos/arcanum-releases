@@ -1,8 +1,8 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: {{ include "tresjr-installer.name" . }}
-  labels: {{- include "tresjr-installer.labels" . | nindent 4 }}
+  name: {{ include "arcanum-installer.name" . }}
+  labels: {{- include "arcanum-installer.labels" . | nindent 4 }}
 spec:
   replicas: 1
   strategy:
@@ -10,12 +10,12 @@ spec:
   selector:
     matchLabels:
       app.kubernetes.io/name: installer
-      app.kubernetes.io/instance: tresjr
+      app.kubernetes.io/instance: arcanum
   template:
     metadata:
-      labels: {{- include "tresjr-installer.labels" . | nindent 8 }}
+      labels: {{- include "arcanum-installer.labels" . | nindent 8 }}
     spec:
-      serviceAccountName: {{ include "tresjr-installer.name" . }}
+      serviceAccountName: {{ include "arcanum-installer.name" . }}
       securityContext:
         runAsNonRoot: true
         runAsUser: 1000
@@ -33,11 +33,11 @@ spec:
             - name: INSTALLER_RELEASE
               value: {{ .Values.image.tag | default .Chart.AppVersion | quote }}
             - name: INSTALLER_DEPLOYMENT
-              value: {{ include "tresjr-installer.name" . }}
+              value: {{ include "arcanum-installer.name" . }}
             - name: BOOTSTRAP_SECRET
-              value: {{ include "tresjr-installer.name" . }}-bootstrap
+              value: {{ include "arcanum-installer.name" . }}-bootstrap
             - name: STATE_SECRET
-              value: {{ include "tresjr-installer.name" . }}-state
+              value: {{ include "arcanum-installer.name" . }}-state
             - name: RELEASES_INDEX_URL
               value: {{ .Values.releasesIndexUrl | quote }}
             {{- with .Values.imagePrefix }}
@@ -50,9 +50,9 @@ spec:
             {{- end }}
           envFrom:
             - secretRef:
-                name: {{ include "tresjr-installer.name" . }}-key
+                name: {{ include "arcanum-installer.name" . }}-key
             - secretRef:
-                name: {{ include "tresjr-installer.name" . }}-bootstrap
+                name: {{ include "arcanum-installer.name" . }}-bootstrap
           readinessProbe:
             tcpSocket:
               port: http
@@ -67,12 +67,12 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: {{ include "tresjr-installer.name" . }}
-  labels: {{- include "tresjr-installer.labels" . | nindent 4 }}
+  name: {{ include "arcanum-installer.name" . }}
+  labels: {{- include "arcanum-installer.labels" . | nindent 4 }}
 spec:
   selector:
     app.kubernetes.io/name: installer
-    app.kubernetes.io/instance: tresjr
+    app.kubernetes.io/instance: arcanum
   ports:
     - name: http
       port: 8080
