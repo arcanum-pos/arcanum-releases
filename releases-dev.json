@@ -3,6 +3,15 @@
   "latest": null,
   "releases": [
     {
+      "version": "0.1.102-dev.1",
+      "tag": "v0.1.102-dev.1",
+      "prerelease": true,
+      "released_at": "2026-12-27T12:14:38.392Z",
+      "format_version": 1,
+      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.102-dev.1/manifest.json",
+      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.102-dev.1"
+    },
+    {
       "version": "0.1.101-dev.1",
       "tag": "v0.1.101-dev.1",
       "prerelease": true,
@@ -172,23 +181,14 @@
       "format_version": 1,
       "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.92-dev.1/manifest.json",
       "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.92-dev.1"
-    },
-    {
-      "version": "0.1.91-dev.3",
-      "tag": "v0.1.91-dev.3",
-      "prerelease": true,
-      "released_at": "2026-11-02T12:33:44.627Z",
-      "format_version": 1,
-      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.91-dev.3/manifest.json",
-      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.91-dev.3"
     }
   ],
   "built_from": {
-    "arcanum-mailer": "3c3798ff202e1e43ff840691b106c787dd077aed",
-    "arcanum-devicehub": "38899efd992763d8626e54f206fd9316d7df3f44",
-    "arcanum-frontends": "90a89f09126bdd4d0c33b87812447b77bd83febc",
-    "arcanum-backend": "bdac3b8cefb3e3e88db258a83741cf3489c9565c",
-    "arcanum-bff": "9d1a5b7dc87d4f926dfead0be7d45182f488f08d",
-    "arcanum-installer": "88144aa10205dcc8ecb6b5b374d23b3509b96c28"
+    "arcanum-mailer": "4f09eb3ff0ada79a09e7d15ba93de4f61b601f31",
+    "arcanum-devicehub": "dcda470176e122fc3fbc88a31cc42bf07f1e7ef9",
+    "arcanum-frontends": "d8a59d84d4589b45a144fd57792037b8316c27dc",
+    "arcanum-backend": "7f8880379a707dbd4bb7725a53a67f7934d0e53e",
+    "arcanum-bff": "04f71378314285a2c610128c05974c09e8cae227",
+    "arcanum-installer": "84d0ac96d284918fd262f978894ea42af9284506"
   }
 }
