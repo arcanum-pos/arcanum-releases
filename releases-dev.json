@@ -3,6 +3,15 @@
   "latest": null,
   "releases": [
     {
+      "version": "0.1.103-dev.1",
+      "tag": "v0.1.103-dev.1",
+      "prerelease": true,
+      "released_at": "2026-12-29T11:08:24.886Z",
+      "format_version": 1,
+      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.103-dev.1/manifest.json",
+      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.103-dev.1"
+    },
+    {
       "version": "0.1.102-dev.1",
       "tag": "v0.1.102-dev.1",
       "prerelease": true,
@@ -172,23 +181,14 @@
       "format_version": 1,
       "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.92-dev.2/manifest.json",
       "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.92-dev.2"
-    },
-    {
-      "version": "0.1.92-dev.1",
-      "tag": "v0.1.92-dev.1",
-      "prerelease": true,
-      "released_at": "2026-11-02T14:06:44.814Z",
-      "format_version": 1,
-      "manifest_url": "https://github.com/arcanum-pos/arcanum-releases/releases/download/v0.1.92-dev.1/manifest.json",
-      "notes_url": "https://github.com/arcanum-pos/arcanum-releases/releases/tag/v0.1.92-dev.1"
     }
   ],
   "built_from": {
     "arcanum-mailer": "4f09eb3ff0ada79a09e7d15ba93de4f61b601f31",
-    "arcanum-devicehub": "dcda470176e122fc3fbc88a31cc42bf07f1e7ef9",
-    "arcanum-frontends": "d8a59d84d4589b45a144fd57792037b8316c27dc",
+    "arcanum-devicehub": "f7bc6234f4863213bb75617df0ca3e569589eabe",
+    "arcanum-frontends": "ca8bbacd0b7363995551a8f3363fd230e3942e68",
     "arcanum-backend": "7f8880379a707dbd4bb7725a53a67f7934d0e53e",
     "arcanum-bff": "04f71378314285a2c610128c05974c09e8cae227",
-    "arcanum-installer": "84d0ac96d284918fd262f978894ea42af9284506"
+    "arcanum-installer": "ac9807b1a70c18d28bb33296cd2f24faf4b6a94c"
   }
 }
